@@ -1,0 +1,307 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para a Maria Isabel 💖 Nosso Dia dos Namorados</title>
+  
+  <!-- FontAwesome for romantic icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Floating Hearts Canvas -->
+  <canvas id="heartCanvas"></canvas>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="hero-subtitle">Minha vida é mais bonita com você</span>
+      <h1 class="hero-title">Feliz Dia dos Namorados!</h1>
+      <p class="hero-message">
+        Criei este espaço especial para celebrarmos a nossa história, os nossos sorrisos e o amor que cultivamos todos os dias. Você é o meu maior presente.
+      </p>
+      
+      <!-- Counter Title -->
+      <p style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); margin-bottom: 15px; font-weight: 500;">
+        Estamos escrevendo nossa história juntos há:
+      </p>
+      
+      <!-- Time counter container -->
+      <div class="countdown-container">
+        <div class="countdown-item">
+          <span class="countdown-num" id="days">00</span>
+          <span class="countdown-label">Dias</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="hours">00</span>
+          <span class="countdown-label">Horas</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="minutes">00</span>
+          <span class="countdown-label">Minutos</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="seconds">00</span>
+          <span class="countdown-label">Segundos</span>
+        </div>
+      </div>
+      
+      <a href="#historia" class="hero-scroll-btn" title="Ver nossa história">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TIMELINE (OUR STORY)
+       ========================================== -->
+  <section class="timeline" id="historia">
+    <div class="container">
+      <h2 class="section-title">Nossa História</h2>
+      <span class="section-subtitle">Os capítulos mais lindos do meu livro da vida</span>
+      
+      <div class="timeline-container">
+        <!-- Event 1 (Left) -->
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <span class="timeline-date">O Começo de Tudo</span>
+            <h3>Como tudo começou...</h3>
+            <img src="assets/foto_inicio.png" alt="Como nos conhecemos" class="timeline-img" onerror="this.src='https://placehold.co/600x400/1e050f/c49b66?text=O+In%C3%ADcio'">
+            <p>
+              Sempre olhava você de longe quando éramos apenas amigos, mas não fazia ideia de que você também tinha interesse em mim. Tudo começou a mudar quando você reagiu a um story meu... Não perdi tempo e te chamei para sair na mesma semana!
+            </p>
+          </div>
+        </div>
+
+        <!-- Event 2 (Right) -->
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="timeline-date">O Primeiro Encontro</span>
+            <h3>Aquele frio na barriga</h3>
+            <img src="assets/foto_encontro.png" alt="Primeiro encontro" class="timeline-img" onerror="this.src='https://placehold.co/600x400/1e050f/c49b66?text=Primeiro+Encontro'">
+            <p>
+              No nosso primeiro encontro, a gente começou a tremer de tão nervosos! Foi algo meio doido, mas foi incrivelmente legal. Como já éramos amigos, a conversa fluiu super bem, mas com uma sintonia completamente diferente de uma amizade comum.
+            </p>
+          </div>
+        </div>
+
+        <!-- Event 3 (Left) -->
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <span class="timeline-date">16 de Janeiro de 2024</span>
+            <h3>O primeiro "Eu Te Amo"</h3>
+            <img src="assets/teamo.png" alt="Primeiro Eu Te Amo" class="timeline-img" onerror="this.src='https://placehold.co/600x400/1e050f/c49b66?text=Eu+Te+Amo'">
+            <p>
+              Falei o primeiro "eu te amo" pessoalmente para você lá na Ice Cream, nosso lugar favorito. Estávamos jogando hockey e, na hora, você travou de surpresa! Mas logo depois respondeu de volta, aquecendo meu coração.
+            </p>
+          </div>
+        </div>
+
+        <!-- Event 4 (Right) -->
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <span class="timeline-date">30 de Junho de 2024</span>
+            <h3>O pedido de namoro (meio doido!)</h3>
+            <img src="assets/foto_namoro.png" alt="Pedido de namoro" class="timeline-img" onerror="this.src='https://placehold.co/600x400/1e050f/c49b66?text=O+Pedido'">
+            <p>
+              Comprei a aliança em maio, mas só conseguimos nos ver em junho. Foi a maior correria para achar o momento perfeito. Quando soube que o show seria só à noite, todos os meus planos foram por água abaixo! Acabei pedindo de um jeito meio desconcertado e, em vez de responder "sim", você soltou um "Sério?". Pensei que estivesse brava, mas você estava era extremamente feliz e finalmente aceitou!
+            </p>
+          </div>
+        </div>
+
+        <!-- Event 5 (Left) -->
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <span class="timeline-date">Retiro Adonai 2025</span>
+            <h3>A certeza de que era você</h3>
+            <img src="assets/foto_santissimo.png" alt="Retiro Adonai 2025" class="timeline-img" onerror="this.src='https://placehold.co/600x400/1e050f/c49b66?text=Certeza+de+N%C3%B3s'">
+            <p>
+              No Retiro Adonai de 2025, durante o momento do Santíssimo, Deus me deu a maior e mais linda confirmação da minha vida. Senti uma paz inexplicável e uma tranquilização que dizia claramente: "é ela". Ali, olhando para você, tive a certeza absoluta de que a Maria Isabel é a mulher certa para a minha vida. Fiquei tão feliz e emocionado que não consegui segurar as lágrimas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PHOTO GALLERY (POLAROID MURAL)
+       ========================================== -->
+  <section class="gallery" id="fotos">
+    <div class="container">
+      <h2 class="section-title">Nossos Momentos</h2>
+      <span class="section-subtitle">Registros favoritos de nós dois</span>
+      
+      <div class="gallery-grid">
+        <!-- Polaroid 1 -->
+        <div class="polaroid">
+          <div class="polaroid-img-wrapper">
+            <img src="assets/polaroid1.png" alt="Nosso momento favorito 1" onerror="this.src='https://placehold.co/400x500/1e050f/c49b66?text=Nosso+Amor'">
+          </div>
+          <span class="polaroid-caption">O sorriso mais lindo de todos 💖</span>
+        </div>
+
+        <!-- Polaroid 2 -->
+        <div class="polaroid">
+          <div class="polaroid-img-wrapper">
+            <img src="assets/polaroid2.png" alt="Nosso momento favorito 2" onerror="this.src='https://placehold.co/400x500/1e050f/c49b66?text=Minha+Paz'">
+          </div>
+          <span class="polaroid-caption">Melhor companhia no mundo ✈️</span>
+        </div>
+
+        <!-- Polaroid 3 -->
+        <div class="polaroid">
+          <div class="polaroid-img-wrapper">
+            <img src="assets/polaroid3.png" alt="Nosso momento favorito 3" onerror="this.src='https://placehold.co/400x500/1e050f/c49b66?text=Nossos+Risos'">
+          </div>
+          <span class="polaroid-caption">Eu amo você em todos os dias mesmo machucado✨</span>
+        </div>
+
+        <!-- Polaroid 4 -->
+        <div class="polaroid">
+          <div class="polaroid-img-wrapper">
+            <img src="assets/polaroid4.png" alt="Nosso momento favorito 4" onerror="this.src='https://placehold.co/400x500/1e050f/c49b66?text=Para+Sempre'">
+          </div>
+          <span class="polaroid-caption">Para sempre, eu e você 🔒</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       LOVE NOTES & POT OF NOTES
+       ========================================== -->
+  <section class="love-notes" id="bilhetes">
+    <div class="container">
+      <h2 class="section-title">Pote do Amor</h2>
+      <span class="section-subtitle">Alguns motivos que me fazem te amar cada dia mais</span>
+      
+      <div class="love-notes-wrapper">
+        <!-- Interactive Jar -->
+        <div class="jar-container">
+          <div class="jar" id="loveJar">
+            <div class="jar-lid"></div>
+            <div class="jar-neck"></div>
+            <!-- Inside jar floating hearts (decorational CSS animation) -->
+            <div class="jar-heart">♥</div>
+            <div class="jar-heart">♥</div>
+            <div class="jar-heart">♥</div>
+            <div class="jar-heart">♥</div>
+            <div class="jar-heart">♥</div>
+            <div class="jar-heart">♥</div>
+            
+            <div class="jar-tag">Me Clique!</div>
+          </div>
+          <p class="jar-instruction">Clique no pote para retirar um bilhete</p>
+        </div>
+
+        <!-- Note Card display area -->
+        <div class="note-display">
+          <p class="note-text" id="noteText">Cada bilhete aqui dentro carrega um pedacinho do que sinto por você. Clique no pote ao lado para começar a ler...</p>
+          <span class="note-author" id="noteAuthor">Com carinho</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MUSIC PLAYER (VINYL PLAYER)
+       ========================================== -->
+  <section class="music-section" id="musica">
+    <div class="container">
+      <h2 class="section-title">Nossa Trilha</h2>
+      <span class="section-subtitle">A trilha sonora dos nossos pensamentos</span>
+      
+      <div class="music-box">
+        <!-- Vinyl Visualizer -->
+        <div class="vinyl-container">
+          <div class="vinyl">
+            <div class="vinyl-center"></div>
+          </div>
+          <div class="tonearm"></div>
+        </div>
+        
+        <!-- Controls & Track Info -->
+        <div class="audio-controls">
+          <h3 class="song-title">Os Anjos Cantam</h3>
+          <p class="song-artist">Jorge &amp; Mateus</p>
+          
+          <div class="control-buttons">
+            <a class="btn-play" id="btnPlay" href="https://open.spotify.com/intl-pt/track/6ccKu0LwJzOhLAxBwP2PTk" target="_blank" rel="noopener" title="Abrir no Spotify">
+              <i class="fab fa-spotify"></i>
+            </a>
+            <a class="spotify-text-link" href="https://open.spotify.com/intl-pt/track/6ccKu0LwJzOhLAxBwP2PTk" target="_blank" rel="noopener">
+              Ouvir no Spotify
+            </a>
+          </div>
+          
+          <!-- Spotify Track Embed -->
+          <iframe
+            class="spotify-embed"
+            src="https://open.spotify.com/embed/track/6ccKu0LwJzOhLAxBwP2PTk?utm_source=generator&theme=0"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROPOSAL SECTION (EASTER EGG QUESTION)
+       ========================================== -->
+  <section class="proposal" id="pergunta">
+    <div class="proposal-box">
+      <div class="proposal-icon">
+        <i class="fas fa-heart"></i>
+      </div>
+      <h2 class="proposal-title">Uma última pergunta importante...</h2>
+      <p class="proposal-desc">Você aceita continuar fazendo minha vida feliz</p>
+      
+      <div class="proposal-buttons">
+        <button class="btn-proposal btn-yes" id="btnYes">SIM! 😍</button>
+        <button class="btn-proposal btn-no" id="btnNo">Não 😢</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SUCCESS MODAL / OVERLAY
+       ========================================== -->
+  <div class="success-overlay" id="successOverlay">
+    <div class="success-content">
+      <div class="success-gif">
+        <!-- Beautiful couple art overlay -->
+        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=300&auto=format&fit=crop" alt="Corações" onerror="this.src='https://placehold.co/300x300/e63956/ffffff?text=%E2%99%A5'">
+      </div>
+      <h2 class="success-title">Eu sabia! ❤️</h2>
+      <p class="success-message">
+        Você é a escolha mais fácil e feliz que faço todos os dias. Prometo te amar, cuidar de você e te fazer sorrir a cada segundo do nosso caminho. Feliz Dia dos Namorados!
+      </p>
+      <button class="btn-close-success" id="btnCloseSuccess">Fechar e ver o site</button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container">
+      <p>Feito com muito <span class="heart">♥</span> para a Maria Isabel.</p>
+      <p style="font-size: 0.8rem; opacity: 0.6;">© 2026 Nosso Amor eterno. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
